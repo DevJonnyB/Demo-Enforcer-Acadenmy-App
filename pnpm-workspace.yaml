@@ -1,0 +1,11 @@
+packages:
+  - .
+  - backend
+
+ignoredBuiltDependencies:
+  - argon2
+  - core-js
+  - simple-git-hooks
+
+onlyBuiltDependencies:
+  - esbuild
